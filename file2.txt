@@ -1,0 +1,7 @@
+File2 has been modified as well
+Line 2 of the file modified
+Line 3 of the file also
+Line 4 of the file  done
+Line 4.5
+Line 4.6
+Line 5 of the file 
